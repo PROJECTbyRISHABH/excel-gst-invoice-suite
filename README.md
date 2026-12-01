@@ -1,6 +1,11 @@
 # SmartGST Invoice System (Excel Workbook + Generator)
 
-A dynamic, multi-sheet **GST Tax Invoice & Business Billing Workbook** (`SmartGST_Invoice_System.xlsx`) built for BBA / Accounting / SMB Finance workflows.
+A dynamic, multi-sheet **GST Tax Invoice & Business Billing Workbook** (`SmartGST_Invoice_System.xlsx`) built for Accounting, Operations, and SMB Finance workflows.
+
+## Quick Start (Open Directly in Excel)
+The ready-to-use workbook **`SmartGST_Invoice_System.xlsx`** is already included in this repository — simply open it in **Microsoft Excel** (no setup or coding required):
+1. Open `SmartGST_Invoice_System.xlsx`.
+2. On the `Invoice` sheet, use the **Client dropdown (`C9`)** and **Product dropdowns (`B15:B26`)** — GSTIN, State, HSN/SAC, Unit Price, and CGST+SGST vs. IGST calculate automatically.
 
 ## Workbook Architecture (4 Connected Sheets)
 1. **`Invoice` (Print-Ready Tax Invoice):**
@@ -14,7 +19,8 @@ A dynamic, multi-sheet **GST Tax Invoice & Business Billing Workbook** (`SmartGS
 4. **`Sales_Register` (Receivables & Revenue Dashboard):**
    - Automated invoice log with `SUM`, `SUMIF`, `COUNTIF` KPIs: Total Sales, Total Collected, Pending Receivables, Total GST, Collection Rate %, and Paid Invoices count.
 
-## Regenerating the Workbook
+## Optional: Regenerating the Workbook from Code
+If you modify `build_invoice_workbook.js` and want to rebuild `SmartGST_Invoice_System.xlsx`:
 ```bash
 npm install
 node build_invoice_workbook.js
